@@ -1,0 +1,13 @@
+{
+  "appId": "com.strempick.firetv",
+  "appName": "StremPick",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}

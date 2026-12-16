@@ -1,0 +1,6 @@
+{
+  "name": "StremPick",
+  "description": "Third-party Stremio companion app to link your account via login or QR code, swipe through movie picks by genre, and manage your watchlist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
